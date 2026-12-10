@@ -25,7 +25,7 @@
 ## 🌐 Idiomas
 
 - **Español:** Nativo
-- **Inglés:** 100%
+- **Inglés:** Avanzado
 
 ---
 
