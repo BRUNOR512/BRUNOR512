@@ -1,4 +1,4 @@
-# ¡Hola! Soy Bruno Román Torres 👋
+# ¡Hola! Soy Bruno Román Torres
 
 ### Estudiante de Ingeniería en Ciencia de Datos e IA · ESPOL
 
